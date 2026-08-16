@@ -1,0 +1,26 @@
+{
+  "name": "module-template",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "rollup -c",
+    "create-symlink": "node tools/create-symlink.mjs"
+  },
+  "author": "JoaquinP",
+  "license": "MIT",
+  "dependencies": {
+    "rollup": "^4.36.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bugs": {
+    "url": "https://github.com/joaquinpereyra98/module-template/issues"
+  },
+  "homepage": "https://github.com/joaquinpereyra98/module-template#readme",
+  "description": "",
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^2.0.0"
+  }
+}
